@@ -1,8 +1,21 @@
-# 8x React Native Template
+# Water Intake Tracker — Daily Hydration App (Using 8x React Native Template)
 
-Production-ready React Native Expo template. Clone it, rename it, brand it, ship it.
-Supabase auth + DB, RevenueCat subscriptions, Sentry, PostHog, and TanStack Query are all pre-wired.
-No boilerplate to write — just build your features.
+Log your daily water intake, set personalized hydration goals based on weight and activity, and never forget to drink again.
+
+**Reference app:** Inspired by Droplet / StressWatch water tracking — a high-retention health habit app.
+
+**What to build:** A mobile hydration tracking app where users log water intake with one tap, set personalized daily goals (based on weight, climate, activity), and receive smart reminders. Include streak tracking and a weekly intake heatmap.
+
+## Key features:
+
+- One-tap water log (custom cup sizes)
+- Personalized daily goal calculator
+- Progress ring with percentage
+- Smart reminder notifications
+- Weekly/monthly intake history chart
+- Streak tracker with milestones
+  
+**Scoring focus:** Logging UX speed, reminder design, and data visualization.
 
 ---
 
